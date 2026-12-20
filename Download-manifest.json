@@ -1,18 +1,18 @@
 {
-  "archive": "RoboGenesis-Demo-Windows-x64-v2.zip",
-  "archiveBytes": 2665958473,
-  "archiveSha256": "6fc575e53be607d763266de47dcf7ce1d6dfbdf00fadf02a7f77bc3ff84fbffc",
-  "files": 621,
+  "archive": "RoboGenesis-Demo-Windows-x64-v3.zip",
+  "archiveBytes": 2654375215,
+  "archiveSha256": "104b79672d2cfda228a3a40edff23ab7e840a18db15cfdab0fb272300fefcaa3",
+  "files": 620,
   "parts": [
     {
-      "file": "RoboGenesis-Demo-Windows-x64-v2.zip.part01",
+      "file": "RoboGenesis-Demo-Windows-x64-v3.zip.part01",
       "bytes": 1800000000,
-      "sha256": "cf5d0f9702c9782008d41145aff0e22b94428c2a9bfe68637df48c3e045af18b"
+      "sha256": "755e474abb8cec5ad189a39f392a277ba72c3a388c0514805c918540dc8e1f9d"
     },
     {
-      "file": "RoboGenesis-Demo-Windows-x64-v2.zip.part02",
-      "bytes": 865958473,
-      "sha256": "d0e695610f50d81e8fd8d71d3a26aee76841207fb4f8ca3cfb6264888ebfde9b"
+      "file": "RoboGenesis-Demo-Windows-x64-v3.zip.part02",
+      "bytes": 854375215,
+      "sha256": "6707936c6566995bfa2b97085af6b7d687949922b83e0261c290fc0ae52ee271"
     }
   ],
   "CRC": "pass",

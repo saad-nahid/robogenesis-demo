@@ -40,10 +40,13 @@ Approve only the software simulation scope. Review the model's choices and the i
 
 ## Scope and provenance
 
-This demonstration is based on implemented platform release **4.12.1-rc.3+classic.3**, public snapshot **demo-2026.12.20-v2**. It is not the full project, every integration or a finished production release. Original primitive robot/workshop assets replace competition-specific meshes. Archived competition recordings, submission documents/film, private profiles, author credentials and development history are excluded. Runtime JavaScript/Python modules are included only as required to run the application and are readable.
+This demonstration is based on implemented platform release **4.12.1-rc.3+classic.3**, public snapshot **demo-2026.12.20-v3**. It is not the full project, every integration or a finished production release. Original primitive robot/workshop assets replace competition-specific meshes. Archived competition recordings, submission documents/film, private profiles, author credentials and development history are excluded. Runtime JavaScript/Python modules are included only as required to run the application and are readable.
 
 The bundled model and runtime dependencies retain their licenses in **RoboGenesis/Notices**. Application rights remain with the project owner. No rights to private project materials or third-party sponsor resources are granted.
 
 ## Development continues
 
 Future work prioritizes stability, usability, broader testing and technical extensions. Roadmap items are not represented as completed features or validated real-world results.
+
+Optional video-frame decoding is not shipped in this snapshot; the interface explains this limitation. The original full platform remains private.
+

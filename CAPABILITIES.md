@@ -33,3 +33,5 @@ Stability, usability, test coverage, hardware integrations and additional teachi
 
 ## Third-party notices
 Read **RoboGenesis/Notices**. Qwen3-4B-Instruct-2507 is bundled as a Q4_K_M GGUF for local inference, under its included Apache-2.0 terms. Other runtimes, libraries and fonts retain their respective notices. RoboGenesis application rights remain with the project owner; distribution of this demo grants no ownership of the private development project.
+
+Video frame decoding is intentionally excluded from this public edition. The optional video UI may still display file metadata; decoded frame analysis requires a separately licensed decoder distribution. No decoder is installed or downloaded automatically.
