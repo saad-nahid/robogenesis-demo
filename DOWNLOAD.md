@@ -1,6 +1,6 @@
 # Download and open the Windows demonstration
 
-**[Open the public v3 release and expand Assets](https://github.com/m-s-gdoxp/robogenesis-demo/releases/tag/demo-2026.12.20-v3).** The repository's automatic Source code ZIP is documentation, not the application. The instructional video is forthcoming; the software is available now.
+**[Open the public v3 release and expand Assets](https://github.com/saad-nahid/robogenesis-demo/releases/tag/demo-2026.12.20-v3).** The repository's automatic Source code ZIP is documentation, not the application. The instructional video is forthcoming; the software is available now.
 
 ## Prepare one download folder
 
@@ -42,3 +42,4 @@ The complete reconstructed archive is 2,654,375,215 bytes, SHA256:
 ```text
 104b79672d2cfda228a3a40edff23ab7e840a18db15cfdab0fb272300fefcaa3
 ```
+

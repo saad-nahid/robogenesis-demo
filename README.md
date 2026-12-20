@@ -5,7 +5,7 @@
 
 ## Delivery status
 
-The tested Windows demonstration software is available now. **[Download v3](https://github.com/m-s-gdoxp/robogenesis-demo/releases/tag/demo-2026.12.20-v3)** · **[Step-by-step quick start](DOWNLOAD.md)**. The instructional video is forthcoming. Use the named release assets, not the automatic **Source code** archive. This repository holds delivery documentation, not the private development history.
+The tested Windows demonstration software is available now. **[Download v3](https://github.com/saad-nahid/robogenesis-demo/releases/tag/demo-2026.12.20-v3)** · **[Step-by-step quick start](DOWNLOAD.md)**. The instructional video is forthcoming. Use the named release assets, not the automatic **Source code** archive. This repository holds delivery documentation, not the private development history.
 
 ## Guided walkthrough
 
@@ -55,6 +55,7 @@ The bundled model and runtime dependencies retain their licenses in **RoboGenesi
 Future work prioritizes stability, usability, broader testing and technical extensions. Roadmap items are not represented as completed features or validated real-world results.
 
 Optional video-frame decoding is not shipped in this snapshot; the interface explains this limitation. The original full platform remains private.
+
 
 
 
