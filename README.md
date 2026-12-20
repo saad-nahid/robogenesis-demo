@@ -11,7 +11,7 @@ The tested Windows demonstration software is available now. **[Download v3](http
 
 [![Watch the RoboGenesis walkthrough](Workshop-cover.jpg)](https://github.com/saad-nahid/robogenesis-demo/releases/download/demo-2026.12.20-v3/RoboGenesis-Quickstart-v3-1080p.mp4)
 
-**[Watch/download 1080p](https://github.com/saad-nahid/robogenesis-demo/releases/download/demo-2026.12.20-v3/RoboGenesis-Quickstart-v3-1080p.mp4)** · [1440p HQ](https://github.com/saad-nahid/robogenesis-demo/releases/download/demo-2026.12.20-v3/RoboGenesis-Quickstart-v3-1440p.mp4) · [Written walkthrough and chapters](Quickstart.md)
+**[Watch/download 1080p](https://github.com/saad-nahid/robogenesis-demo/releases/download/demo-2026.12.20-v3/RoboGenesis-Quickstart-v3-1080p.mp4)** · [Written walkthrough and chapters](Quickstart.md)
 
 4 min 24 s, English narration with Chinese subtitles. Covers download and launch, simulation, Python, local AI, comparison, scoped MCP and reopening saved work.
 

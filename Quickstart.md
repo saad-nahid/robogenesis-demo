@@ -6,9 +6,9 @@
 
 **4 min 24 s · 8 chapters · Windows x64.** Start with [the Windows software release](https://github.com/saad-nahid/robogenesis-demo/releases/tag/demo-2026.12.20-v3). The examples use a local workspace and synthetic data. The two [exercise recordings](#follow-the-experiments) are included with this guide.
 
-[Watch/download 1080p](https://github.com/saad-nahid/robogenesis-demo/releases/download/demo-2026.12.20-v3/RoboGenesis-Quickstart-v3-1080p.mp4) · [Optional 1440p HQ](https://github.com/saad-nahid/robogenesis-demo/releases/download/demo-2026.12.20-v3/RoboGenesis-Quickstart-v3-1440p.mp4)
+[Watch/download 1080p](https://github.com/saad-nahid/robogenesis-demo/releases/download/demo-2026.12.20-v3/RoboGenesis-Quickstart-v3-1080p.mp4)
 
-Both the 1080p and 1440p MP4s have eight chapter markers, English audio, visible Simplified Chinese subtitles and selectable English and Chinese tracks. If you see Chinese twice, turn off the additional subtitle track. The preview above shows chapter 3.
+The 1080p MP4 has eight chapter markers, English audio, visible Simplified Chinese subtitles and selectable English and Chinese tracks. If you see Chinese twice, turn off the additional subtitle track. The preview above shows chapter 3.
 
 | Time | Chapter | What to check |
 |---|---|---|

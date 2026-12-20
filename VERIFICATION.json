@@ -18,6 +18,5 @@
   "publicRelease": "published demo-2026.12.20-v3 with approved guide",
   "optionalVideoFrameDecoder": "excluded; UI explicitly marks unsupported",
   "v3CoreEvidence": "mission/model/MCP/Python bytes unchanged from passed real E2E; native and generic simulation checks rerun on v3",
-  "guide1080pSha256": "c3f852de133b81e54baac024e31b1dffd037afbda6e1ff6e9811616695e24b71",
-  "guide1440pSha256": "03e9a73bc6f766cfff063140a955e7433ae965ef410143d8958b787babdfc558"
+  "guide1080pSha256": "c3f852de133b81e54baac024e31b1dffd037afbda6e1ff6e9811616695e24b71"
 }
