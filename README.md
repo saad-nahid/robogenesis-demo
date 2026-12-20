@@ -7,6 +7,10 @@
 
 The actual platform demo has been built and tested. The download release is being finalized with its instructional video. Until the release is published, do not use the automatic **Source code** archive as an application download. This repository holds delivery documentation, not the private development history.
 
+## Guided walkthrough
+
+**Video pending final voice review.** See [guide delivery status](GUIDE.md). The application release remains unpublished until the guide is included.
+
 ## What you can try
 
 | Capability | Verified in this demonstration build |
@@ -49,4 +53,5 @@ The bundled model and runtime dependencies retain their licenses in **RoboGenesi
 Future work prioritizes stability, usability, broader testing and technical extensions. Roadmap items are not represented as completed features or validated real-world results.
 
 Optional video-frame decoding is not shipped in this snapshot; the interface explains this limitation. The original full platform remains private.
+
 
