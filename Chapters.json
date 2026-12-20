@@ -1,0 +1,58 @@
+[
+  {
+    "number": "01",
+    "start": 0.0,
+    "end": 36.875,
+    "title": "Download and launch",
+    "zh": "下载与启动"
+  },
+  {
+    "number": "02",
+    "start": 36.875,
+    "end": 61.541666666666664,
+    "title": "Set up an experiment",
+    "zh": "新建实验"
+  },
+  {
+    "number": "03",
+    "start": 61.541666666666664,
+    "end": 98.625,
+    "title": "Find the first mistake",
+    "zh": "定位第一次偏离"
+  },
+  {
+    "number": "04",
+    "start": 98.625,
+    "end": 125.75,
+    "title": "Change one line of Python",
+    "zh": "只改一行 Python"
+  },
+  {
+    "number": "05",
+    "start": 125.75,
+    "end": 148.875,
+    "title": "Measure the drift",
+    "zh": "测量侧向偏移"
+  },
+  {
+    "number": "06",
+    "start": 148.875,
+    "end": 187.58333333333334,
+    "title": "Run the local agent",
+    "zh": "运行本地智能体"
+  },
+  {
+    "number": "07",
+    "start": 187.58333333333334,
+    "end": 219.91666666666666,
+    "title": "Compare before adopting",
+    "zh": "先验证，再采纳"
+  },
+  {
+    "number": "08",
+    "start": 219.91666666666666,
+    "end": 264.125,
+    "title": "Share a case and reopen",
+    "zh": "授权读取与重新打开"
+  }
+]

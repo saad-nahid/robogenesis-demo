@@ -5,11 +5,15 @@
 
 ## Delivery status
 
-The tested Windows demonstration software is available now. **[Download v3](https://github.com/saad-nahid/robogenesis-demo/releases/tag/demo-2026.12.20-v3)** · **[Step-by-step quick start](DOWNLOAD.md)**. The instructional video is forthcoming. Use the named release assets, not the automatic **Source code** archive. This repository holds delivery documentation, not the private development history.
+The tested Windows demonstration software is available now. **[Download v3](https://github.com/saad-nahid/robogenesis-demo/releases/tag/demo-2026.12.20-v3)** · **[Step-by-step quick start](DOWNLOAD.md)**. [Watch the 4:24 guide](GUIDE.md). Use the named release assets, not the automatic **Source code** archive. This repository holds delivery documentation, not the private development history.
 
 ## Guided walkthrough
 
-**Instructional video forthcoming.** See [guide delivery status](GUIDE.md). The software release is available independently; no guide video is included yet.
+[![Watch the RoboGenesis walkthrough](Workshop-cover.jpg)](https://github.com/saad-nahid/robogenesis-demo/releases/download/demo-2026.12.20-v3/RoboGenesis-Quickstart-v3-1080p.mp4)
+
+**[Watch/download 1080p](https://github.com/saad-nahid/robogenesis-demo/releases/download/demo-2026.12.20-v3/RoboGenesis-Quickstart-v3-1080p.mp4)** · [1440p HQ](https://github.com/saad-nahid/robogenesis-demo/releases/download/demo-2026.12.20-v3/RoboGenesis-Quickstart-v3-1440p.mp4) · [Written walkthrough and chapters](Quickstart.md)
+
+4 min 24 s, English narration with Chinese subtitles. Covers download and launch, simulation, Python, local AI, comparison, scoped MCP and reopening saved work.
 
 ## What you can try
 

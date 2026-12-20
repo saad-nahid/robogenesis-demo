@@ -1,7 +1,9 @@
-# Guide delivery status
+# RoboGenesis AI guided walkthrough
 
-The narrated guide is pending final voice review. No guide video is published yet.
+[![RoboGenesis workshop cover](Workshop-cover.jpg)](https://github.com/saad-nahid/robogenesis-demo/releases/download/demo-2026.12.20-v3/RoboGenesis-Quickstart-v3-1080p.mp4)
 
-The final guide will cover the actual demonstration edition: download and verified extraction, launch, synthetic workspace, simulation and comparisons, Controller Studio, the bundled local AI workflow, scoped MCP, saving and reopening, and limitations. Optional video-frame decoding and external hardware integrations are excluded.
+**4:24 · English narration · Chinese subtitles · 8 chapters**
 
-Final chapter timestamps and video download links will be added after the approved video is available. No working capture files, logs, private workspaces or submission film will be distributed.
+[Watch/download 1080p](https://github.com/saad-nahid/robogenesis-demo/releases/download/demo-2026.12.20-v3/RoboGenesis-Quickstart-v3-1080p.mp4) · [1440p HQ](https://github.com/saad-nahid/robogenesis-demo/releases/download/demo-2026.12.20-v3/RoboGenesis-Quickstart-v3-1440p.mp4) · [Written quick start](Quickstart.md) · [Chapters](Chapters.md) · [Transcript](Transcript.md)
+
+The selected guide shows the actual v3 demonstration edition with synthetic exercises. Narration uses local Kokoro af_heart; visible Chinese subtitles and selectable English/Chinese tracks are included. Production disclosures and voice attribution are in the written quick start. No voice weights or capture workspaces are distributed.

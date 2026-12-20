@@ -1,6 +1,6 @@
 # Download and open the Windows demonstration
 
-**[Open the public v3 release and expand Assets](https://github.com/saad-nahid/robogenesis-demo/releases/tag/demo-2026.12.20-v3).** The repository's automatic Source code ZIP is documentation, not the application. The instructional video is forthcoming; the software is available now.
+**[Open the public v3 release and expand Assets](https://github.com/saad-nahid/robogenesis-demo/releases/tag/demo-2026.12.20-v3).** The repository's automatic Source code ZIP is documentation, not the application. The [instructional video](GUIDE.md) and software are available.
 
 ## Prepare one download folder
 
