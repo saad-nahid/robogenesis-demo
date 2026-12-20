@@ -5,11 +5,11 @@
 
 ## Delivery status
 
-The actual platform demo has been built and tested. The download release is being finalized with its instructional video. Until the release is published, do not use the automatic **Source code** archive as an application download. This repository holds delivery documentation, not the private development history.
+The tested Windows demonstration software is available now. **[Download v3](https://github.com/m-s-gdoxp/robogenesis-demo/releases/tag/demo-2026.12.20-v3)** · **[Step-by-step quick start](DOWNLOAD.md)**. The instructional video is forthcoming. Use the named release assets, not the automatic **Source code** archive. This repository holds delivery documentation, not the private development history.
 
 ## Guided walkthrough
 
-**Video pending final voice review.** See [guide delivery status](GUIDE.md). The application release remains unpublished until the guide is included.
+**Instructional video forthcoming.** See [guide delivery status](GUIDE.md). The software release is available independently; no guide video is included yet.
 
 ## What you can try
 

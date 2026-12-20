@@ -1,6 +1,6 @@
 # Download and open the Windows demonstration
 
-**Release pending:** the application assets are currently in an unpublished draft. These instructions describe the final v3 download; they do not mean the download is already public. The repository's automatic Source code ZIP is documentation, not the application.
+**[Open the public v3 release and expand Assets](https://github.com/m-s-gdoxp/robogenesis-demo/releases/tag/demo-2026.12.20-v3).** The repository's automatic Source code ZIP is documentation, not the application. The instructional video is forthcoming; the software is available now.
 
 ## Prepare one download folder
 
