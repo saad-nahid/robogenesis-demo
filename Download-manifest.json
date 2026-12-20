@@ -1,0 +1,20 @@
+{
+  "archive": "RoboGenesis-Demo-Windows-x64-v2.zip",
+  "archiveBytes": 2665958473,
+  "archiveSha256": "6fc575e53be607d763266de47dcf7ce1d6dfbdf00fadf02a7f77bc3ff84fbffc",
+  "files": 621,
+  "parts": [
+    {
+      "file": "RoboGenesis-Demo-Windows-x64-v2.zip.part01",
+      "bytes": 1800000000,
+      "sha256": "cf5d0f9702c9782008d41145aff0e22b94428c2a9bfe68637df48c3e045af18b"
+    },
+    {
+      "file": "RoboGenesis-Demo-Windows-x64-v2.zip.part02",
+      "bytes": 865958473,
+      "sha256": "d0e695610f50d81e8fd8d71d3a26aee76841207fb4f8ca3cfb6264888ebfde9b"
+    }
+  ],
+  "CRC": "pass",
+  "streamReassembly": "pass"
+}

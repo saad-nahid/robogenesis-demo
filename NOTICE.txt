@@ -1,0 +1,2 @@
+RoboGenesis demonstration distribution
+Copyright 2026 RoboGenesis AI project owner. All rights reserved except as granted by applicable included third-party licenses. This repository documents an authorized demonstration download; it does not grant ownership of the private development project. Third-party runtime and model terms are supplied with the downloadable application. No sponsor-proprietary asset rights are granted.
