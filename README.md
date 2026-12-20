@@ -27,6 +27,8 @@ The local AI workflow was tested without paid cloud API keys. This does not clai
 
 ## Quick start
 
+Follow the [step-by-step download and launch instructions](DOWNLOAD.md) for the exact filenames, terminal command and recovery steps.
+
 1. Use the application release assets, not this repository's Source code ZIP.
 2. Download both named `.part01` and `.part02` files, `Download-manifest.json` and `Join-Demo.ps1` into one fresh folder.
 3. Run `Join-Demo.ps1` in an allowed PowerShell session. It verifies both parts, joins them, verifies the whole ZIP and extracts it. Do not weaken execution policy or security protections if your computer blocks a script; contact the publisher for an alternative private transfer of the single ZIP.
@@ -53,5 +55,6 @@ The bundled model and runtime dependencies retain their licenses in **RoboGenesi
 Future work prioritizes stability, usability, broader testing and technical extensions. Roadmap items are not represented as completed features or validated real-world results.
 
 Optional video-frame decoding is not shipped in this snapshot; the interface explains this limitation. The original full platform remains private.
+
 
 
