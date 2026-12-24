@@ -1,0 +1,38 @@
+{
+  "schema": "robogenesis.setup-verification/v1",
+  "version": "2026-12-24.1",
+  "sha256": "b41d399a371283de3f779250145834f4a6ca52c4d17c01d40e027e5745c65248",
+  "bytes": 24576,
+  "pinnedApplicationSnapshot": "demo-2026.12.20-v3",
+  "pinnedArchiveSha256": "104b79672d2cfda228a3a40edff23ab7e840a18db15cfdab0fb272300fefcaa3",
+  "source": "Setup.cs",
+  "build": "Windows .NET Framework csc /target:winexe /platform:x64 /optimize+",
+  "unitChecks": [
+    "traversal and absolute/ADS paths rejected",
+    "part size and SHA256 checked",
+    "existing destination refused",
+    "cancellation before assembly",
+    "no partial archive left by cancelled assembly"
+  ],
+  "actualNetworkCheck": "Same C# downloader followed GitHub HTTPS redirect and downloaded/hash-verified pinned 635-byte release manifest",
+  "largeDownloadEndpoints": "Both current public part URLs return HTTP 200 with expected lengths and GitHub release-assets host",
+  "fullSizeLocalIntegration": {
+    "allExtractedFilesMatchV3": true,
+    "files": 620,
+    "bad": [],
+    "freshArchiveActuallyAssembled": true,
+    "archiveSha256": "104b79672d2cfda228a3a40edff23ab7e840a18db15cfdab0fb272300fefcaa3",
+    "diagnosticExitCode": 0,
+    "independentHashCheckSeconds": 7.1,
+    "method": "Latest compiled helper verified actual release parts in a fresh cache, assembled a new full-size ZIP and extracted into a new destination. Independent Python verified the assembled archive and all extracted file sizes/SHA256 hashes. No application launch."
+  },
+  "notTested": [
+    "Full 2.65 GB internet transfer through GUI",
+    "External users or every Windows configuration",
+    "Digital signing; helper remains unsigned"
+  ],
+  "applicationAutomaticallyLaunched": false,
+  "adminRequired": false,
+  "securitySettingChanges": false,
+  "OPCChanged": false
+}

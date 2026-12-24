@@ -2,7 +2,13 @@
 
 **[Open the public v3 release and expand Assets](https://github.com/saad-nahid/robogenesis-demo/releases/tag/demo-2026.12.20-v3).** The repository's automatic Source code ZIP is documentation, not the application. The [instructional video](GUIDE.md) and software are available.
 
-## Prepare one download folder
+## Recommended: verified Windows setup helper
+
+[Download RoboGenesis-Setup.exe](https://github.com/saad-nahid/robogenesis-demo/raw/refs/heads/main/Install/RoboGenesis-Setup.exe), choose a new local destination and click **Download and set up**. It handles both part downloads, verifies the pinned SHA256 hashes, joins the archive and extracts it. Then click **Open demo folder** and open **Open RoboGenesis.cmd** yourself.
+
+No manual PowerShell command is needed for this path. Windows x64, .NET Framework 4.8, WebView2 and 10 GB free are required. The helper and app are unsigned: do not bypass Windows protections. [Source and verification](Install/README.md). Application release bytes are unchanged. The manual method below remains available.
+
+## Manual method: prepare one download folder
 
 Use Windows x64 with Microsoft WebView2. This is a portable application, not an installer. Keep about 10 GB free for the downloaded parts, assembled archive and extracted application. Further space is needed for your own saved work.
 

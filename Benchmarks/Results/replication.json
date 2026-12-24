@@ -1,0 +1,19 @@
+{
+  "schema": "robogenesis.public-replication/v1",
+  "protocolSha256": "fdbc24691e80205fd8537f0aa16d75b0db5952798903d95cc6f4b96ff23ab471",
+  "twoIndependentLiveModelStarts": true,
+  "liveCallsPerStart": 12,
+  "liveChoicesEqualAcrossStarts": true,
+  "deterministicTrialsEqualAcrossLiveStartsAndReplay": true,
+  "probeMetricsEqualAcrossLiveStartsAndReplay": true,
+  "freshSetupExtractionReplayUsingBundledNodeMatches": true,
+  "simulationSha256": "4128f2093939d0fbae7410db18706b9187feb31a7628af3cdde3284edc7374a8",
+  "selectionSha256": "ac7bf35837bba6d9de5fea0baee666115bb3559c2c6b45c6e1354bcba54ab185",
+  "primaryRunMode": "live",
+  "repeatRunMode": "live",
+  "replayRunMode": "replay",
+  "liveRunIsNotReplay": true,
+  "manualHumanTimingStudy": false,
+  "independentExternalValidation": false,
+  "publishedOriginalLiveDataUnmodified": true
+}

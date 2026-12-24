@@ -1,11 +1,26 @@
 <p align="center"><img src="assets/mark.svg" width="76" alt="RoboGenesis AI logo"></p>
 <h1 align="center">RoboGenesis AI</h1>
-<p align="center">A local engineering workspace for simulation, evidence and bounded AI workflows.</p>
-<p align="center"><strong>Demonstration edition · Windows x64 · 20 December 2026</strong></p>
+<p align="center">Compare controller changes, inspect their effects and preserve reproducible evidence.</p>
+<p align="center"><strong>Demo v3 · Windows x64 · benchmark and setup update 24 December 2026</strong></p>
 
 ## Delivery status
 
-The tested Windows demonstration software is available now. **[Download v3](https://github.com/saad-nahid/robogenesis-demo/releases/tag/demo-2026.12.20-v3)** · **[Step-by-step quick start](DOWNLOAD.md)**. [Watch the 4:24 guide](GUIDE.md). Use the named release assets, not the automatic **Source code** archive. This repository holds delivery documentation, not the private development history.
+The tested Windows demonstration software is available now. **[Download v3](https://github.com/saad-nahid/robogenesis-demo/releases/tag/demo-2026.12.20-v3)** · **[Step-by-step quick start](DOWNLOAD.md)**. [Watch the 4:24 guide](GUIDE.md). Use the named release assets, not the automatic **Source code** archive. This repository holds delivery documentation and public verification/setup tools, not the private development history.
+
+## Evidence you can reproduce
+
+[Benchmark method and commands](Benchmarks/README.md) · [Results, including failures](Benchmarks/REPORT.md) · [Raw data](Benchmarks/Results/)
+
+- 240 distinct synthetic course/policy/seed runs, each repeated twice with matching trace hashes, plus 120 dedicated safety-probe runs.
+- On 12 project-authored English/Chinese requests, the local model selected the intended preset in 12/12 cases versus 6/12 for the shipped keyword matcher; a second model start gave the same choices.
+- This supports a narrow **language-interpretation** benefit, not autonomous controller invention or superiority over explicit preset selection.
+- **Known failures:** the public pose-blackout cases did not finish under any preset; smooth failed the two tight-track cases. Review the complete report before choosing a policy. These findings do not change the already submitted OPC materials.
+
+## Easier Windows setup
+
+**[Download the verified setup helper](https://github.com/saad-nahid/robogenesis-demo/raw/refs/heads/main/Install/RoboGenesis-Setup.exe)** · [Source, checks and instructions](Install/README.md)
+
+Choose a new local folder and click **Download and set up**. The helper downloads the existing release parts, verifies their pinned hashes and extracts them. Open the demo yourself afterward. Windows x64, .NET Framework 4.8, WebView2 and 10 GB free are required. This is unsigned; do not bypass Windows protections. [Manual download](DOWNLOAD.md) remains supported. Application release bytes are unchanged.
 
 ## Guided walkthrough
 
@@ -31,7 +46,7 @@ The local AI workflow was tested without paid cloud API keys. This does not clai
 
 ## Quick start
 
-Follow the [step-by-step download and launch instructions](DOWNLOAD.md) for the exact filenames, terminal command and recovery steps.
+For the simplest path, use the [verified Windows setup helper](Install/README.md). The manual path below remains available; exact filenames and recovery steps are in [DOWNLOAD.md](DOWNLOAD.md).
 
 1. Use the application release assets, not this repository's Source code ZIP.
 2. Download both named `.part01` and `.part02` files, `Download-manifest.json` and `Join-Demo.ps1` into one fresh folder.

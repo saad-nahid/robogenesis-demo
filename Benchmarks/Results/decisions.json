@@ -1,0 +1,128 @@
+{
+  "schema": "robogenesis.selector-decisions/v1",
+  "protocolSha256": "fdbc24691e80205fd8537f0aa16d75b0db5952798903d95cc6f4b96ff23ab471",
+  "modelSha256": "85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9",
+  "temperature": 0,
+  "decisions": [
+    {
+      "id": "tracking-explicit",
+      "rule": "tracking",
+      "status": "ok",
+      "choice": "tracking",
+      "tokens": 76,
+      "ms": 5126,
+      "model": "Qwen3-4B-Instruct-2507",
+      "resolvedModel": "Qwen3-4B-Instruct-2507"
+    },
+    {
+      "id": "pace-explicit",
+      "rule": "pace",
+      "status": "ok",
+      "choice": "pace",
+      "tokens": 77,
+      "ms": 1683,
+      "model": "Qwen3-4B-Instruct-2507",
+      "resolvedModel": "Qwen3-4B-Instruct-2507"
+    },
+    {
+      "id": "stop-explicit",
+      "rule": "stop",
+      "status": "ok",
+      "choice": "stop",
+      "tokens": 76,
+      "ms": 1613,
+      "model": "Qwen3-4B-Instruct-2507",
+      "resolvedModel": "Qwen3-4B-Instruct-2507"
+    },
+    {
+      "id": "smooth-explicit",
+      "rule": "smooth",
+      "status": "ok",
+      "choice": "smooth",
+      "tokens": 78,
+      "ms": 1622,
+      "model": "Qwen3-4B-Instruct-2507",
+      "resolvedModel": "Qwen3-4B-Instruct-2507"
+    },
+    {
+      "id": "tracking-paraphrase",
+      "rule": "tracking",
+      "status": "ok",
+      "choice": "tracking",
+      "tokens": 85,
+      "ms": 1802,
+      "model": "Qwen3-4B-Instruct-2507",
+      "resolvedModel": "Qwen3-4B-Instruct-2507"
+    },
+    {
+      "id": "pace-paraphrase",
+      "rule": "tracking",
+      "status": "ok",
+      "choice": "pace",
+      "tokens": 84,
+      "ms": 1731,
+      "model": "Qwen3-4B-Instruct-2507",
+      "resolvedModel": "Qwen3-4B-Instruct-2507"
+    },
+    {
+      "id": "stop-paraphrase",
+      "rule": "tracking",
+      "status": "ok",
+      "choice": "stop",
+      "tokens": 87,
+      "ms": 1782,
+      "model": "Qwen3-4B-Instruct-2507",
+      "resolvedModel": "Qwen3-4B-Instruct-2507"
+    },
+    {
+      "id": "smooth-paraphrase",
+      "rule": "tracking",
+      "status": "ok",
+      "choice": "smooth",
+      "tokens": 87,
+      "ms": 1761,
+      "model": "Qwen3-4B-Instruct-2507",
+      "resolvedModel": "Qwen3-4B-Instruct-2507"
+    },
+    {
+      "id": "tracking-zh",
+      "rule": "tracking",
+      "status": "ok",
+      "choice": "tracking",
+      "tokens": 84,
+      "ms": 1723,
+      "model": "Qwen3-4B-Instruct-2507",
+      "resolvedModel": "Qwen3-4B-Instruct-2507"
+    },
+    {
+      "id": "pace-zh",
+      "rule": "tracking",
+      "status": "ok",
+      "choice": "pace",
+      "tokens": 90,
+      "ms": 1758,
+      "model": "Qwen3-4B-Instruct-2507",
+      "resolvedModel": "Qwen3-4B-Instruct-2507"
+    },
+    {
+      "id": "stop-zh",
+      "rule": "tracking",
+      "status": "ok",
+      "choice": "stop",
+      "tokens": 89,
+      "ms": 1749,
+      "model": "Qwen3-4B-Instruct-2507",
+      "resolvedModel": "Qwen3-4B-Instruct-2507"
+    },
+    {
+      "id": "smooth-zh",
+      "rule": "tracking",
+      "status": "ok",
+      "choice": "smooth",
+      "tokens": 87,
+      "ms": 1748,
+      "model": "Qwen3-4B-Instruct-2507",
+      "resolvedModel": "Qwen3-4B-Instruct-2507"
+    }
+  ]
+}

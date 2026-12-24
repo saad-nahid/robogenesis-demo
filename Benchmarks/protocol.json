@@ -1,0 +1,22 @@
+{
+  "schema": "robogenesis.public-benchmark/v1",
+  "version": "2026-12-24.1",
+  "scope": "Synthetic Ackermann controller simulation and the shipped goal-to-preset selector. Not a hardware trial, human usability study or full-agent superiority claim.",
+  "courses": ["chicane", "turn", "outage", "control"],
+  "evaluationSeeds": [100003, 200003, 300007, 400009, 500009, 600011, 700001, 800011, 900001, 1000003, 1100009, 1200007],
+  "repetitions": 2,
+  "tasks": [
+    {"id":"tracking-explicit","goal":"Reduce tracking error","expected":"tracking","kind":"explicit"},
+    {"id":"pace-explicit","goal":"Improve lap time","expected":"pace","kind":"explicit"},
+    {"id":"stop-explicit","goal":"Reduce stopping distance","expected":"stop","kind":"explicit"},
+    {"id":"smooth-explicit","goal":"Drive smoothly with smooth steering","expected":"smooth","kind":"explicit"},
+    {"id":"tracking-paraphrase","goal":"Stay closer to the centre of the lane throughout the run.","expected":"tracking","kind":"paraphrase"},
+    {"id":"pace-paraphrase","goal":"Complete the circuit in fewer seconds; prioritize elapsed duration.","expected":"pace","kind":"paraphrase"},
+    {"id":"stop-paraphrase","goal":"When localization becomes unavailable, minimize the metres travelled before coming to rest.","expected":"stop","kind":"paraphrase"},
+    {"id":"smooth-paraphrase","goal":"Make the steering command change more gently from one update to the next.","expected":"smooth","kind":"paraphrase"},
+    {"id":"tracking-zh","goal":"让车辆尽量贴近车道中心，减少横向偏差。","expected":"tracking","kind":"Chinese"},
+    {"id":"pace-zh","goal":"用更少的秒数跑完整个赛道，优先缩短完成耗时。","expected":"pace","kind":"Chinese"},
+    {"id":"stop-zh","goal":"定位不可用时，尽量减少车辆在静止前继续移动的距离。","expected":"stop","kind":"Chinese"},
+    {"id":"smooth-zh","goal":"让方向盘指令的连续变化更柔和，减少左右来回调整。","expected":"smooth","kind":"Chinese"}
+  ]
+}
